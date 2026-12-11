@@ -1,8 +1,8 @@
 # syntax=docker/dockerfile:1
 # Base images pinned by digest: production builds exactly what was tested. Digestabot opens a pull request
 # when Chainguard publishes a new digest; the nightly-latest workflow overrides these ARGs to test today's latest.
-ARG BUILD_IMAGE=cgr.dev/chainguard/go:latest@sha256:b9a6c30f787d3c609265c04b2f546334009edc5e5f28c40a0bdede809ac82618
-ARG RUNTIME_IMAGE=cgr.dev/chainguard/static:latest@sha256:fe55470f22d3259488d9d3739168d8f04da67755f0b69382bc26eda4a7d3d327
+ARG BUILD_IMAGE=cgr.dev/chainguard/go:latest@sha256:3cf0f74ef97e2085ae7cfe05c06d434e2b7ea60f1ff65e2cafd6458ca520ccdc
+ARG RUNTIME_IMAGE=cgr.dev/chainguard/static:latest@sha256:9616212efb30553fb3426d2ce6dc82ff0c0199b209052683a76401331b654b80
 
 # Production image: tests run in the build stage, only a static binary ships.
 FROM ${BUILD_IMAGE} AS build
