@@ -25,8 +25,8 @@
 # Pin both images, and let automation (Renovate or Digestabot) open a pull request when a new digest
 # is published, so base-image updates are tested and reviewed like any other change.
 # Verify Chainguard's signature on these digests in CI before building (sign-and-verify.sh, step 1).
-ARG BUILD_IMAGE=cgr.dev/chainguard/python:latest-dev@sha256:REPLACE_WITH_DIGEST
-ARG RUNTIME_IMAGE=cgr.dev/chainguard/python:latest@sha256:REPLACE_WITH_DIGEST
+ARG BUILD_IMAGE=cgr.dev/chainguard/python:latest-dev@sha256:4c61dd87ad071360d0e20300b582792acdf241620ca7ff2e94d9906ef783fb98sha256:REPLACE_WITH_DIGEST
+ARG RUNTIME_IMAGE=cgr.dev/chainguard/python:latest@sha256:7a4e243d92ce8af16120ca813b7ce38df49cc2c1c1e90d7a605b32a7c12f9146sha256:REPLACE_WITH_DIGEST
 
 
 # -----------------------------------------------------------------------------------------------------
